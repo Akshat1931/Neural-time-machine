@@ -55,7 +55,7 @@ Then open `http://localhost:8501` in your browser.
 
 ```bash
 GEMINI_API_KEY=your_gemini_api_key_here
-GEMINI_MODEL_NAME=gemini-1.5-pro
+GEMINI_MODEL_NAME=gemini-2.5-flash
 ```
 
 3. Build and start the app:
